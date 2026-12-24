@@ -53,3 +53,9 @@ THIRD_PARTY_NOTICES.md
 The package is supported for Windows x64 applications built with a compatible
 Microsoft Visual C++ toolset. Source and CMake package installation remain
 available for other platforms and toolchains.
+
+## Documentation
+
+- [Nightflyer API Reference](https://systemlocker.net/documentation/nightflyer)
+- [Offline Software Licensing](https://systemlocker.net/solutions/offline-software-licensing)
+- [C++ Software Licensing](https://systemlocker.net/solutions/cpp-software-licensing)

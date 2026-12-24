@@ -1,8 +1,11 @@
 # System Locker Nightflyer — C++
 
-Official C++20 client for System Locker Nightflyer offline authorization
-leases. It signs each request with an installation P-256 key and accepts only
-Ed25519-signed, locally pinned Nightflyer objects.
+Official C++20 client for [System Locker Nightflyer](https://systemlocker.net/documentation/nightflyer)
+[offline authorization leases](https://systemlocker.net/solutions/offline-software-licensing).
+It signs each request with an installation P-256 key and accepts only
+Ed25519-signed, locally pinned Nightflyer objects. For a broader overview of
+C++ licensing, hardware binding, and binary hardening, see the
+[C++ Software Licensing guide](https://systemlocker.net/solutions/cpp-software-licensing).
 
 There are three supported ways to integrate the library into your application:
 
@@ -162,6 +165,13 @@ signed state snapshot and the OS clock. A successful signed online response
 repairs a bad local time checkpoint but does not extend an existing lease's
 signed expiry. Memory-only sessions are not persisted across application or OS
 restarts.
+
+## Documentation
+
+- [Nightflyer API Reference](https://systemlocker.net/documentation/nightflyer): lease lifecycle, key rotation, status checks, and protocol specification
+- [Offline Software Licensing](https://systemlocker.net/solutions/offline-software-licensing): how signed, device-bound offline leases work in production
+- [C++ Software Licensing](https://systemlocker.net/solutions/cpp-software-licensing) — licensing C++ desktop software with Nightflyer, Bedrock, SL-HWID, and Rampart
+- [SL-HWID Integration Guide](https://systemlocker.net/documentation/sl-hwid): generating a fault-tolerant hardware identifier in C++20
 
 ## Security addendum
 
